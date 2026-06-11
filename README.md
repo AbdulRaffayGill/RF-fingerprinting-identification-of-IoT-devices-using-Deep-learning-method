@@ -1,0 +1,2 @@
+# RF-fingerprinting-identification-of-IoT-devices-using-Deep-learning-method
+This repository explores physical layer security for wireless and IoT devices by extracting unique hardware fingerprints from radio signals. It implements the Device Authentication Code framework, which typically trains an unsupervised Convolutional Autoencoder on raw signal samples from authorized devices and authenticates them using a K-S test.
